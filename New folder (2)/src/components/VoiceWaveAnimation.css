@@ -1,0 +1,19 @@
+.voice-wave-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem 0;
+}
+
+.voice-wave-canvas {
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 30px rgba(16, 185, 129, 0.3));
+}
+
+@media (max-width: 768px) {
+  .voice-wave-canvas {
+    width: 100%;
+    max-width: 300px;
+  }
+}
